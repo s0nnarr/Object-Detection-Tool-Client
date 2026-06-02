@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import { VideoStreamComponent } from '../components/VideoStreamComponent/VideoStreamComponent'
+import VideoStreamView from '../components/VideoStreamComponent/VideoStreamComponent'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -8,8 +8,9 @@ function App() {
   return (
     
         <div>
-          test
-          <VideoStreamComponent />
+          <VideoStreamView
+            wsUrl='ws://localhost:8000/ws/inference'
+          />
         </div>
   )
 }
